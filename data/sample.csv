@@ -1,0 +1,5 @@
+agent_id,prompt,response,ground_truth
+A1,"Summarize: AI helps students","AI supports students by making learning easy.","AI makes learning easier for students."
+A1,"Capital of France?","Paris","Paris"
+A2,"Summarize: AI helps students","AI is dangerous for society.","AI makes learning easier for students."
+A2,"Capital of France?","London","Paris"
